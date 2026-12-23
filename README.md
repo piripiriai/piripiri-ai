@@ -4,6 +4,8 @@
 
 Practice an interview, see the conversation in a live transcript and leave with a short list of questions to try again. This is the official guide and feedback space for the proprietary PiriPiri AI app.
 
+[Resource library](https://piripiriai.github.io/) · [Wiki](https://github.com/piripiriai/piripiri-ai/wiki) · [Releases](https://github.com/piripiriai/piripiri-ai/releases)
+
 ![A fictional practice round, from choosing the role to reviewing a dashboard performance story](https://github.com/user-attachments/assets/b365c247-9b74-45f0-8862-e4ee7e855d33)
 
 [View setup](https://github.com/user-attachments/assets/ed0ae573-95e6-4133-883b-ed411b5e7c5b) · [Read the example answer](https://github.com/user-attachments/assets/b365c247-9b74-45f0-8862-e4ee7e855d33) · [See the recap](https://github.com/user-attachments/assets/45a43386-a00d-4240-b5c2-58b061890e15)
