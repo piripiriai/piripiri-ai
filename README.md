@@ -19,6 +19,16 @@ Practice an interview, see the conversation in a live transcript and leave with 
 
 Prefer to rehearse with pen and paper? Use the [mock interview kit](https://github.com/piripiriai/mock-interview-kit).
 
+## Free practice resources
+
+| I want to… | Start here |
+| --- | --- |
+| Rehearse with a partner | [Mock interview kit](https://github.com/piripiriai/mock-interview-kit) · [Practice scorecard](https://github.com/piripiriai/mock-interview-kit/blob/main/scorecard.md) |
+| Choose what to study | [Awesome Interview Preparation](https://github.com/piripiriai/awesome-interview-preparation) · [30-day roadmap](https://github.com/piripiriai/awesome-interview-preparation/blob/main/roadmap.md) |
+| Practice technical answers | [20 questions and answer guides](https://github.com/piripiriai/interview-questions) · [System design cases](https://github.com/piripiriai/system-design-interview-guide) |
+| Explain my experience | [Behavioral interview guide](https://github.com/piripiriai/behavioral-interview-guide) · [Resume templates](https://github.com/piripiriai/resume-templates) |
+| Review a conversation | [Meeting notes templates](https://github.com/piripiriai/meeting-notes-templates) · [Meeting tools comparison exercise](https://github.com/piripiriai/awesome-ai-meeting-tools) |
+
 ## Common questions
 
 **Can I try this on my own?** Yes. Read a question aloud, pause and give your answer. For a two-person rehearsal, test both audio sources with a consenting partner first.
@@ -35,4 +45,6 @@ Prefer to rehearse with pen and paper? Use the [mock interview kit](https://gith
 
 [Report a reproducible bug or request a feature](https://github.com/piripiriai/piripiri-ai/issues). Include your app version, operating system, expected result and what happened with a fictional example. For a feature request, describe the task you are trying to finish.
 
-**Issues are public.** Keep transcripts, CVs, recordings, account details, logs and security reports private. For account help, use the contact options on [our website](https://piripiriai.com/).
+**Issues are public.** Keep transcripts, CVs, recordings, account details, logs and security reports private. For account help, contact **hi@piripiriai.com**.
+
+[![PiriPiri AI chili logo](https://piripiriai.com/chili-icon.png)](https://piripiriai.com/)
