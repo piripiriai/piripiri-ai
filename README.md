@@ -1,6 +1,6 @@
 # PiriPiri AI
 
-[Download the desktop app](https://piripiriai.com/download) · [Setup guide](https://github.com/piripiriai/piripiri-docs) · [Pricing](https://piripiriai.com/pricing) · [Privacy](https://piripiriai.com/privacy)
+[Download the desktop app](https://piripiriai.com/download) · [Homebrew for Apple Silicon](https://github.com/piripiriai/homebrew-tap#install) · [Setup guide](https://github.com/piripiriai/piripiri-docs) · [Pricing](https://piripiriai.com/pricing) · [Privacy](https://piripiriai.com/privacy)
 
 Practice an interview, see the conversation in a live transcript and leave with a short list of questions to try again. This is the official guide and feedback space for the proprietary PiriPiri AI app.
 
